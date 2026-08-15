@@ -1,0 +1,8 @@
+dist/
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
